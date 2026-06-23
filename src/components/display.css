@@ -1,0 +1,56 @@
+.display-screen{
+    width: 100%;
+    height: 85%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: green; */
+
+}
+
+.display-screen .game-screen{
+    width: 95%;
+    height: 95%;
+    border: 1px solid black;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr); 
+    grid-template-rows: repeat(2, 1fr);
+    gap: 1rem; /* space between cards */
+    padding: 1rem;
+}
+
+.display-screen .game-screen .cards {
+  border: 1px solid black;
+  border-radius: 8px;
+  /* aspect-ratio: 3 / 4; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f9f9f9;
+   overflow: hidden;
+   
+
+}
+
+.display-screen .game-screen .cards img{
+    background-position: center;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    display: block;
+}
+
+.display-screen .game-screen .turn{
+    animation: turn 2s ease-out forwards;
+}
+
+@keyframes turn {
+    90%{
+        transform: rotateY(80deg);
+    }
+    
+}
+
+
